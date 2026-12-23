@@ -1,3 +1,4 @@
+export type HelpFilter = "Все" | "Волонтёрство" | "Платная помощь";
 export type Service = { icon: string; label: string };
 export type Person = {
   id: number;

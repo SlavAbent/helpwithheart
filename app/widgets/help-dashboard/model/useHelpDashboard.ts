@@ -1,6 +1,12 @@
-import { filterPeople, useHelpStore, type Person } from "~/entities/help";
-import { useTheme } from "~/features/theme/model/useTheme";
-import type { DashboardTab, RequestStage } from "../ui/types";
+import {
+  canSubmitHelpRequest,
+  filterPeople,
+  useHelpStore,
+  type HelpFilter,
+  type Person,
+} from "~/entities/help";
+import { useTheme } from "~/features/theme";
+import type { DashboardTab, RequestStage } from "./types";
 
 export function useHelpDashboard() {
   const { theme } = useTheme();
@@ -8,7 +14,7 @@ export function useHelpDashboard() {
   const store = useHelpStore();
   const tab = ref<DashboardTab>("people");
   const search = ref("");
-  const filter = ref("Все");
+  const filter = ref<HelpFilter>("Все");
   const selected = ref<Person | null>(null);
   const service = ref("");
   const date = ref("");
@@ -28,17 +34,22 @@ export function useHelpDashboard() {
   function openPerson(person: Person) {
     selected.value = person;
     service.value = "";
+    date.value = "";
+    time.value = "";
     stage.value = "card";
     kind.value =
       person.kind === "paid" ? "Платная помощь" : "Волонтёрская помощь";
   }
   function submitRequest() {
     if (
-      !selected.value ||
-      !service.value ||
-      !date.value ||
-      !time.value ||
-      date.value < today
+      !canSubmitHelpRequest({
+        person: selected.value,
+        service: service.value,
+        date: date.value,
+        time: time.value,
+        today: new Date().toLocaleDateString("en-CA"),
+      }) ||
+      !selected.value
     )
       return;
     store.addRequest({
@@ -59,5 +70,25 @@ export function useHelpDashboard() {
     });
     socialResult.value = "";
   }
-  return { theme, store, tab, search, filter, selected, service, date, time, kind, stage, socialPerson, socialType, socialResult, people, today, openPerson, submitRequest, addCheck };
+  return {
+    theme,
+    store,
+    tab,
+    search,
+    filter,
+    selected,
+    service,
+    date,
+    time,
+    kind,
+    stage,
+    socialPerson,
+    socialType,
+    socialResult,
+    people,
+    today,
+    openPerson,
+    submitRequest,
+    addCheck,
+  };
 }

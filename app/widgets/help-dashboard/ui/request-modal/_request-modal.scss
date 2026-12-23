@@ -1,0 +1,149 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #142b22a8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  z-index: 10;
+}
+.modal {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  width: min(100%, 620px);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 34px;
+}
+.close {
+  position: absolute;
+  right: 22px;
+  top: 16px;
+  border: 0;
+  background: none;
+  font-size: 30px;
+  color: #829187;
+}
+.modal h2 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 12px 0;
+}
+.modal h3 {
+  font-size: 15px;
+  margin-top: 24px;
+}
+.modal .ui-paragraph {
+  color: #7d8b81;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.modal-person {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+.modal-person h2,
+.modal-person .ui-paragraph {
+  margin: 0;
+}
+.avatar.small {
+  width: 64px;
+  height: 64px;
+  font-size: 18px;
+  flex: none;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.service-grid button {
+  border: 1px solid #e7ece5;
+  background: #fff;
+  border-radius: 7px;
+  text-align: left;
+  padding: 12px;
+  font-size: 12px;
+  color: #415b4c;
+}
+.service-grid button .ui-inline {
+  margin-right: 8px;
+}
+.service-grid button.chosen {
+  border-color: #59866d;
+  background: #eef5ed;
+}
+.notice {
+  background: #f3f6f0;
+  border-radius: 7px;
+  padding: 14px;
+  margin: 18px 0;
+  font-size: 12px;
+}
+.notice .ui-paragraph {
+  margin: 5px 0 0;
+  font-size: 12px;
+}
+.wide {
+  width: 100%;
+}
+.medical {
+  border-top: 1px solid #edf0ea;
+  margin-top: 20px;
+  padding-top: 18px;
+  font-size: 12px;
+}
+.medical a {
+  color: #315b48;
+  text-decoration: underline;
+  font-weight: 800;
+}
+.medical .ui-paragraph {
+  margin-bottom: 0;
+  font-size: 12px;
+}
+form label {
+  display: block;
+  color: #405a4c;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 18px 0;
+}
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #dfe7df;
+  border-radius: 6px;
+  background: white;
+  padding: 12px;
+  margin-top: 8px;
+  color: #31493e;
+}
+textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+.back {
+  display: block;
+  border: 0;
+  background: none;
+  padding: 0;
+  margin-bottom: 25px;
+  color: #688475;
+  font-size: 12px;
+}
+.fine {
+  font-size: 11px !important;
+}
+.empty {
+  color: #849087;
+  margin: 35px 0;
+}

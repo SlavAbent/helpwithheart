@@ -1,0 +1,14 @@
+footer {
+  background: #fff;
+  border-top: 1px solid #edf0eb;
+  padding: 36px max(36px, calc((100vw - 1248px) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer .ui-paragraph,
+footer > .ui-inline {
+  font-size: 11px;
+  color: #a0aaa2;
+  margin: 8px 0;
+}

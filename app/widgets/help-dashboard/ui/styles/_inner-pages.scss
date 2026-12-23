@@ -1,0 +1,84 @@
+.inner-page {
+  max-width: 1248px;
+  margin: auto;
+  min-height: 70vh;
+  padding: 80px 36px 100px;
+}
+.inner-page h1 {
+  font-size: 58px;
+}
+.lead {
+  max-width: 650px;
+  font-size: 15px;
+}
+.empty-panel {
+  text-align: center;
+  background: #f2f5ef;
+  border-radius: 12px;
+  padding: 60px 20px;
+  margin-top: 40px;
+}
+.empty-panel .ui-paragraph,
+.surface .ui-paragraph,
+.muted {
+  color: #849087;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.empty-icon,
+.success-icon {
+  font-size: 42px;
+  color: #d98e70;
+}
+.social-grid,
+.charity-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 35px;
+}
+.surface,
+.list-card {
+  background: white;
+  border: 1px solid #e7ece5;
+  border-radius: 10px;
+  padding: 28px;
+}
+.surface h2 {
+  font-size: 26px;
+}
+.charity-icon {
+  font-size: 44px;
+  color: #d98e70;
+  margin-bottom: 15px;
+}
+.charity .muted {
+  margin-top: 24px;
+}
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 35px;
+}
+.list-card h3 {
+  margin: 18px 0 8px;
+}
+.list-card .ui-paragraph {
+  color: #849087;
+  font-size: 13px;
+}
+.list-card strong {
+  font-size: 13px;
+}
+.check {
+  padding: 16px 0;
+  border-top: 1px solid #edf0ea;
+  font-size: 13px;
+}
+.check .ui-inline {
+  float: right;
+  color: #8a9b90;
+}
+.check .ui-paragraph {
+  margin: 8px 0 0;
+}

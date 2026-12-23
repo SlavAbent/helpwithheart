@@ -7,7 +7,12 @@ defineProps({
 });
 </script>
 <template>
-  <component :is="as" :class="block ? 'ui-paragraph' : 'ui-inline'"
-    ><slot
-  /></component>
+  <component
+    :is="as"
+    :class="
+      /^h[1-6]$/.test(as) ? undefined : block ? 'ui-paragraph' : 'ui-inline'
+    "
+  >
+    <slot />
+  </component>
 </template>

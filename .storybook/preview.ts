@@ -1,1 +1,1 @@
-import "../app/shared/styles/main.scss";
+import "../app/styles/main.scss";

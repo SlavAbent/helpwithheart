@@ -9,7 +9,12 @@
     "typecheck": "nuxt typecheck",
     "test": "node --test tests/*.test.mjs",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "format": "prettier --write \"app/**/*.{vue,ts,scss}\" nuxt.config.ts \".storybook/*.ts\" \"tests/**/*.{ts,mjs}\" \"*.config.{ts,mjs}\"",
+    "format:check": "prettier --check \"app/**/*.{vue,ts,scss}\" nuxt.config.ts \".storybook/*.ts\" \"tests/**/*.{ts,mjs}\" \"*.config.{ts,mjs}\"",
+    "lint": "nuxt prepare && eslint .",
+    "test:components": "vitest run",
+    "test:e2e": "pnpm build && playwright test"
   },
   "dependencies": {
     "@pinia/nuxt": "latest",
@@ -20,10 +25,15 @@
     "vue-router": "latest"
   },
   "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
     "@nuxtjs/storybook": "^11.0.3",
+    "@playwright/test": "^1.66.1",
     "@storybook-vue/nuxt": "^11.0.3",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/test-utils": "^2.6.0",
+    "eslint": "^10.17.0",
     "happy-dom": "^21.0.4",
+    "prettier": "^3.10.3",
     "sass": "^1.109.0",
     "storybook": "^11.1.0",
     "typescript": "^5.9.3",

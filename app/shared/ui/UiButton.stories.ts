@@ -5,7 +5,12 @@ const meta = {
   title: "Shared/UiButton",
   component: UiButton,
   args: { default: "Нажать" },
-  render: (args) => ({ components: { UiButton }, setup: () => ({ args }), template: '<UiButton class="button primary" v-bind="args">{{ args.default }}</UiButton>' }),
+  render: (args) => ({
+    components: { UiButton },
+    setup: () => ({ args }),
+    template:
+      '<UiButton class="button primary" v-bind="args">{{ args.default }}</UiButton>',
+  }),
 } satisfies Meta<typeof UiButton>;
 export default meta;
 type Story = StoryObj<typeof meta>;

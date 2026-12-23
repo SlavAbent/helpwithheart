@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{t as e}from"./BvPWqgOe.js";import{o as t,y as n}from"./BElZyGR9.js";var r;function i(){return(i=e((()=>{t(),r=n({name:`StorybookFallbackPage`,setup(){return()=>null}})})))()}i();export{r as default};

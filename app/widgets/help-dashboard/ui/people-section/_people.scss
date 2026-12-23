@@ -1,0 +1,82 @@
+.people-section {
+  max-width: 1320px;
+  margin: auto;
+  padding: 100px 36px 90px;
+}
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+.section-heading h2,
+.bottom-banner h2 {
+  font-size: 43px;
+  margin: 13px 0;
+}
+.section-heading .ui-paragraph,
+.bottom-banner .ui-paragraph,
+.lead {
+  color: #849087;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.people-total {
+  font-size: 12px;
+  font-weight: 700;
+  color: #72837a;
+  padding-bottom: 15px;
+}
+.people-total .ui-inline {
+  color: #c98769;
+  margin-left: 10px;
+}
+.filters {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 27px 0;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e4e9e2;
+  border-radius: 7px;
+  background: white;
+  padding: 0 15px;
+  min-width: 330px;
+}
+.search .ui-inline {
+  font-size: 25px;
+  color: #849b8a;
+}
+.search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 14px 0;
+  font-size: 12px;
+}
+.filter-buttons {
+  display: flex;
+  gap: 7px;
+}
+.filter-buttons button {
+  border: 1px solid #e6ebe5;
+  color: #74857a;
+  background: white;
+  border-radius: 6px;
+  padding: 0 15px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.filter-buttons button.selected {
+  background: #315c4b;
+  border-color: #315c4b;
+  color: #fff;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}

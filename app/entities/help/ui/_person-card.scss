@@ -1,0 +1,103 @@
+.person-card {
+  border: 1px solid #e9ece5;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+.card-top {
+  height: 142px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f4ed;
+  position: relative;
+}
+.card-arrow {
+  position: absolute;
+  right: 17px;
+  top: 16px;
+  color: #8da094;
+}
+.avatar {
+  height: 94px;
+  width: 94px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  color: #fff;
+  position: relative;
+}
+.avatar .ui-icon {
+  position: absolute;
+  right: -5px;
+  bottom: 0;
+  font-size: 23px;
+  color: #fff4d8;
+}
+.peach {
+  background: #dba18a;
+}
+.sage {
+  background: #91ab99;
+}
+.lavender {
+  background: #aaa7b7;
+}
+.yellow {
+  background: #d3b27e;
+}
+.card-body {
+  padding: 21px;
+}
+.location {
+  font-size: 10px;
+  color: #9aaba0;
+  font-weight: 700;
+}
+.card-body h3 {
+  font-size: 15px;
+  margin: 12px 0 4px;
+}
+.age {
+  font-size: 11px;
+  color: #a0aaa2;
+}
+.card-body .ui-paragraph {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #849087;
+  min-height: 57px;
+  margin: 15px 0;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-height: 52px;
+  align-content: start;
+}
+.tags .ui-inline,
+.badge {
+  background: #f0f4ee;
+  color: #668477;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+}
+.card-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 0;
+  border-top: 1px solid #edf0ea;
+  background: none;
+  color: #385f4d;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 17px 0 0;
+  margin-top: 9px;
+}

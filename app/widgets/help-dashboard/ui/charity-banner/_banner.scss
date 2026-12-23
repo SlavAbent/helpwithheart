@@ -1,0 +1,29 @@
+.bottom-banner {
+  max-width: 1248px;
+  margin: 0 auto 80px;
+  border-radius: 10px;
+  background: #e8efe7;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 38px 50px;
+}
+.bottom-banner > div {
+  flex: 1;
+}
+.banner-star {
+  font-size: 64px;
+  color: #dc9a78;
+}
+.bottom-banner h2 {
+  font-size: 32px;
+}
+.bottom-banner .ui-paragraph {
+  margin: 0;
+  max-width: 590px;
+}
+.light {
+  background: white;
+  color: #315b48;
+  white-space: nowrap;
+}

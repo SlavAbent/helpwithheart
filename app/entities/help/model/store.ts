@@ -1,6 +1,6 @@
 import { defineStore } from "pinia";
 
-import type { HelpRequest, Person, Service, SocialCheck } from "./types";
+import type { HelpRequest, Service, SocialCheck } from "./types";
 import { mockDataPeople } from "../data/mock-data";
 
 export const services: Service[] = [
@@ -15,13 +15,19 @@ export const services: Service[] = [
 
 export const useHelpStore = defineStore("help", {
   state: () => ({
-    people: mockDataPeople as Person[],
+    people: mockDataPeople.map((person) => ({
+      ...person,
+      needs: [...person.needs],
+    })),
     requests: [] as HelpRequest[],
     checks: [] as SocialCheck[],
   }),
   actions: {
     addRequest(request: Omit<HelpRequest, "id">) {
-      this.requests.push({ ...request, id: Date.now() });
+      this.requests.push({
+        ...request,
+        id: this.requests.reduce((max, item) => Math.max(max, item.id), 0) + 1,
+      });
     },
     addCheck(check: SocialCheck) {
       this.checks.push(check);

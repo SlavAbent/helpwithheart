@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{t as e}from"./BvPWqgOe.js";import{C as t,T as n,g as r,o as i}from"./BElZyGR9.js";var a;function o(){return(o=e((()=>{a=(e,t)=>{let n=e.__vccOpts||e;for(let[e,r]of t)n[e]=r;return n}})))()}function s(e,i){return t(),r(`button`,null,[n(e.$slots,`default`)])}var c,l;function u(){return(u=e((()=>{i(),o(),c={},l=a(c,[[`render`,s]])})))()}export{o as i,u as n,a as r,l as t};
