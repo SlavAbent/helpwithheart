@@ -1,0 +1,250 @@
+@media (max-width: 1000px) {
+  nav {
+    gap: 14px;
+  }
+  .header-inner {
+    gap: 15px;
+    padding: 0 22px;
+  }
+  .header-cta {
+    display: none;
+  }
+  .hero {
+    padding: 45px 25px;
+    gap: 25px;
+  }
+  .hero-art {
+    min-height: 350px;
+  }
+  .how {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 35px 25px;
+  }
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bottom-banner {
+    margin: 0 25px 60px;
+  }
+  .people-section {
+    padding: 70px 25px;
+  }
+  .art-heart {
+    font-size: 130px;
+  }
+}
+@media (max-width: 650px) {
+  .header-inner {
+    height: auto;
+    min-height: 70px;
+    flex-wrap: wrap;
+    gap: 0;
+    padding: 14px 20px;
+  }
+  .brand {
+    font-size: 23px;
+  }
+  nav {
+    order: 2;
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    gap: 22px;
+  }
+  nav button {
+    font-size: 11px;
+  }
+  .demo {
+    font-size: 10px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 20px;
+    gap: 35px;
+  }
+  .hero h1 {
+    font-size: 50px;
+  }
+  .hero-note {
+    margin-top: 30px;
+  }
+  .hero-art {
+    min-height: 300px;
+  }
+  .how {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 35px 20px;
+  }
+  .how h2 {
+    margin-bottom: 0;
+  }
+  .people-section {
+    padding: 60px 20px;
+  }
+  .section-heading h2 {
+    font-size: 35px;
+  }
+  .people-total {
+    display: none;
+  }
+  .filters {
+    flex-direction: column;
+  }
+  .search {
+    min-width: 0;
+  }
+  .filter-buttons button {
+    padding: 12px 10px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card-body .ui-paragraph {
+    min-height: 0;
+  }
+  .tags {
+    min-height: 0;
+  }
+  .bottom-banner {
+    margin: 0 20px 50px;
+    padding: 30px;
+    display: block;
+  }
+  .banner-star {
+    font-size: 40px;
+  }
+  .bottom-banner h2 {
+    font-size: 30px;
+  }
+  .bottom-banner .button {
+    margin-top: 20px;
+  }
+  .social-grid,
+  .charity-cards {
+    grid-template-columns: 1fr;
+  }
+  .inner-page {
+    padding: 55px 20px 70px;
+  }
+  .inner-page h1 {
+    font-size: 43px;
+  }
+  .modal {
+    padding: 27px 20px;
+  }
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  footer {
+    padding: 30px 20px;
+  }
+}
+
+.ui-paragraph {
+  display: block;
+  font-size: inherit;
+}
+.ui-inline {
+  font-size: inherit;
+}
+.ui-icon {
+  font-style: normal;
+}
+.theme-toggle {
+  border: 1px solid #dfe7df;
+  background: transparent;
+  color: inherit;
+  border-radius: 8px;
+  padding: 9px 13px;
+  font-size: 20px;
+}
+.app-shell {
+  min-height: 100vh;
+  background: #fbfaf7;
+  color: #233c34;
+}
+.theme-dark {
+  background: #17231e;
+  color: #edf5ef;
+  color-scheme: dark;
+}
+.theme-dark .header,
+.theme-dark footer,
+.theme-dark .person-card,
+.theme-dark .surface,
+.theme-dark .list-card,
+.theme-dark .modal,
+.theme-dark .search,
+.theme-dark .filter-buttons button,
+.theme-dark .service-grid button,
+.theme-dark input,
+.theme-dark select,
+.theme-dark textarea {
+  background: #24352c;
+  color: #edf5ef;
+  border-color: #42584a;
+}
+.theme-dark .how,
+.theme-dark .bottom-banner,
+.theme-dark .empty-panel,
+.theme-dark .notice {
+  background: #293d31;
+}
+.theme-dark .demo {
+  background: #384033;
+  color: #e4dcc7;
+}
+.theme-dark .card-top,
+.theme-dark .hero-art {
+  background: #344a3c;
+}
+.theme-dark .art-arch {
+  background: #57745e;
+}
+.theme-dark .art-note,
+.theme-dark .light {
+  background: #e8efe7;
+  color: #315b48;
+}
+.theme-dark .search input {
+  background: transparent;
+}
+.theme-dark .filter-buttons button.selected,
+.theme-dark .primary {
+  background: #59866d;
+  color: #fff;
+}
+.theme-dark .service-grid button.chosen {
+  background: #41664e;
+  border-color: #a4d5b3;
+}
+.theme-dark nav button,
+.theme-dark .ui-paragraph,
+.theme-dark .lead,
+.theme-dark .muted,
+.theme-dark .age,
+.theme-dark .location,
+.theme-dark .people-total,
+.theme-dark footer > .ui-inline {
+  color: #b6cabc;
+}
+.theme-dark nav button.active,
+.theme-dark .text-link,
+.theme-dark .card-button,
+.theme-dark .medical a,
+.theme-dark form label {
+  color: #d3ecda;
+}
+.theme-dark .section-kicker,
+.theme-dark .eyebrow {
+  color: #edac89;
+}
+.theme-dark .tags .ui-inline,
+.theme-dark .badge {
+  background: #385344;
+  color: #d5e9d8;
+}
+.theme-dark .theme-toggle {
+  border-color: #647d6c;
+}

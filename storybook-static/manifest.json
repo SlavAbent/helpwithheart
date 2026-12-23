@@ -1,0 +1,101 @@
+{
+  "_BElZyGR9.js": {
+    "file": "_nuxt/BElZyGR9.js",
+    "name": "iframe",
+    "imports": [
+      "_BvPWqgOe.js",
+      "_CkBjFhAc.js"
+    ],
+    "dynamicImports": [
+      "app/shared/ui/UiButton.stories.ts",
+      "app/pages/index.vue",
+      "node_modules/.pnpm/@storybook-vue+nuxt@11.0.3_b4050f3d81bc73cbaf7556eafe347516/node_modules/@storybook-vue/nuxt/dist/runtime/app/fallback-page.js",
+      "node_modules/.pnpm/h3@2.1.2_crossws@0.4.17_srvx@1.0.11_/node_modules/h3/dist/_entries/service-worker.mjs"
+    ],
+    "css": [
+      "_nuxt/iframe.eYYP4N5h.css"
+    ]
+  },
+  "_Bn7gk8FK.js": {
+    "file": "_nuxt/Bn7gk8FK.js",
+    "name": "UiButton",
+    "imports": [
+      "_BvPWqgOe.js",
+      "_BElZyGR9.js"
+    ]
+  },
+  "_BvPWqgOe.js": {
+    "file": "_nuxt/BvPWqgOe.js",
+    "name": "rolldown-runtime"
+  },
+  "_CkBjFhAc.js": {
+    "file": "_nuxt/CkBjFhAc.js",
+    "name": "preload-helper",
+    "imports": [
+      "_BvPWqgOe.js"
+    ]
+  },
+  "_iframe.eYYP4N5h.css": {
+    "file": "_nuxt/iframe.eYYP4N5h.css",
+    "src": "_iframe.eYYP4N5h.css"
+  },
+  "app/pages/index.vue": {
+    "file": "_nuxt/BApiyv3u.js",
+    "name": "pages",
+    "src": "app/pages/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_BvPWqgOe.js",
+      "_BElZyGR9.js",
+      "_Bn7gk8FK.js"
+    ]
+  },
+  "app/shared/ui/UiButton.stories.ts": {
+    "file": "_nuxt/DnVsWSSF.js",
+    "name": "UiButton.stories",
+    "src": "app/shared/ui/UiButton.stories.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_BvPWqgOe.js",
+      "_Bn7gk8FK.js"
+    ]
+  },
+  "iframe.html": {
+    "file": "_nuxt/ikLWp46e.js",
+    "name": "iframe",
+    "src": "iframe.html",
+    "isEntry": true,
+    "imports": [
+      "_BElZyGR9.js"
+    ]
+  },
+  "node_modules/.pnpm/@storybook-vue+nuxt@11.0.3_b4050f3d81bc73cbaf7556eafe347516/node_modules/@storybook-vue/nuxt/dist/runtime/app/fallback-page.js": {
+    "file": "_nuxt/DXjxnLAI.js",
+    "name": "fallback-page",
+    "src": "node_modules/.pnpm/@storybook-vue+nuxt@11.0.3_b4050f3d81bc73cbaf7556eafe347516/node_modules/@storybook-vue/nuxt/dist/runtime/app/fallback-page.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_BvPWqgOe.js",
+      "_BElZyGR9.js"
+    ]
+  },
+  "node_modules/.pnpm/h3@2.1.2_crossws@0.4.17_srvx@1.0.11_/node_modules/h3/dist/_entries/service-worker.mjs": {
+    "file": "_nuxt/DytUXQoF.js",
+    "name": "service-worker",
+    "src": "node_modules/.pnpm/h3@2.1.2_crossws@0.4.17_srvx@1.0.11_/node_modules/h3/dist/_entries/service-worker.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_BvPWqgOe.js"
+    ]
+  },
+  "node_modules/.pnpm/storybook@11.1.0_react@19.3.1/node_modules/storybook/dist/mocking-utils/mocker-runtime.js": {
+    "file": "vite-inject-mocker-entry.js",
+    "name": "mocker-runtime",
+    "src": "node_modules/.pnpm/storybook@11.1.0_react@19.3.1/node_modules/storybook/dist/mocking-utils/mocker-runtime.js",
+    "isEntry": true,
+    "imports": [
+      "_BvPWqgOe.js",
+      "_CkBjFhAc.js"
+    ]
+  }
+}
